@@ -47,11 +47,15 @@ https://youtu.be/kP4LdmbNpxs
 - ejs
 - nodemon
 - express
+- multer
+- chart.js
+- express-session
+- express-mysql-session
+- fs
 
 ## 사용된 언어
 - HTML
 - Javascript
-- PHP
 
 ## 참고자료 (PDF)
 - Project_2_git.pdf
